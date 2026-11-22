@@ -32,7 +32,7 @@ SELECT * FROM products where OnSale = true;
 SELECT AVG(Price) FROM products;
 
 -- find all Geek Squad employees who don't have a middle initial
-SELECT * FROM employees WHERE Title = "Geek Squad";
+SELECT * FROM employees WHERE Title = "Geek Squad" AND MiddleInitial is NULL;
 
 -- find all products from the products table whose stock level is in the range -- of 500 to 1200. Order by Price from least to greatest
 SELECT * FROM products WHERE StockLevel BETWEEN 500 AND 1200 ORDER BY Price;
